@@ -1,0 +1,13 @@
+# Node modules
+node_modules/
+
+# Next.js build folder
+.next/
+dist/
+
+# Environment variables
+.env
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
